@@ -1,0 +1,22 @@
+# Build output
+backend/target/
+frontend/dist/
+frontend/.angular/
+frontend/out-tsc/
+frontend/node_modules/
+
+# IDEs
+.idea/
+*.iml
+*.classpath
+*.project
+.settings/
+
+# Env & secrets
+.env
+*.local
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

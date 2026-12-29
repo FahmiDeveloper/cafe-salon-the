@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Café Salon de Thé Backend (Spring Boot)",
+      "request": "launch",
+      "mainClass": "com.cafe.salonthe.CafeSalonTheApplication",
+      "projectName": "cafe-salon-the-backend",
+      "cwd": "${workspaceFolder}/backend",
+      "env": {
+        "DB_URL": "jdbc:postgresql://localhost:5432/cafe_salon_the",
+        "DB_USERNAME": "cafe",
+        "DB_PASSWORD": "cafe"
+      }
+    },
+    {
+      "type": "chrome",
+      "name": "Café Salon de Thé Frontend (Angular :4200)",
+      "request": "launch",
+      "url": "http://localhost:4200",
+      "webRoot": "${workspaceFolder}/frontend/src"
+    }
+  ]
+}

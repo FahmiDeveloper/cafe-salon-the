@@ -1,0 +1,28 @@
+{
+  "folders": [
+    { "name": "Le Jasmin (racine)", "path": ".." },
+    { "name": "backend (Spring Boot)", "path": "../backend" },
+    { "name": "frontend (Angular)", "path": "../frontend" }
+  ],
+  "settings": {
+    "files.encoding": "utf8",
+    "files.eol": "\n",
+    "editor.tabSize": 2,
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nonexistentProfiles": "ignore",
+    "[java]": { "editor.tabSize": 4 },
+    "[sql]": { "editor.tabSize": 4 },
+    "typescript.preferences.importModuleSpecifier": "relative"
+  },
+  "extensions": {
+    "recommendations": [
+      "vmware.vscode-spring-boot",
+      "vscjava.vscode-spring-initializr",
+      "redhat.java",
+      "angular.ng-template",
+      "mtxr.sqltools",
+      "mtxr.sqltools-driver-pg",
+      "esbenp.prettier-vscode"
+    ]
+  }
+}
